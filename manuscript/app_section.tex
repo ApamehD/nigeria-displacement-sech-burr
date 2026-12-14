@@ -1,0 +1,81 @@
+\section{Application to displacement event sizes in Nigeria}\label{sec:application}
+
+\subsection{Data}
+
+IDMC's Internal Displacement Updates for Nigeria \citep{IDMC2026} list, for each incident that caused displacement, one or more figures with the number of people displaced, the date, the location and the type of event. Several sources may report on the same incident at the same place; IDMC marks one figure per record as recommended and keeps the others for triangulation. We use the \nRec{} recommended figures dated between 19 March 2025 and 6 December 2026, which come from \nEvents{} incidents: \nConf{} records arise from conflict and violence and \nDis{} from floods, storms and other disasters. A record gives the number displaced at one location, so a large incident affecting several places contributes several records.
+
+The sizes range from \dataMin{} to \dataMax{} people with median \dataMed{}, and only \nDistinct{} distinct values occur, since many figures are rounded estimates. On the logarithmic scale the data have standard deviation \sdLog{} and skewness \skewLog{}. The largest tenth of the records contains \topTenShare{} per cent of the \dataTotal{} people displaced. Hill estimates of the tail index fall steadily as more order statistics are used, from \hillTwenty{} with $k=20$ to \hillFifty{} with $k=50$ and \hillHundredFifty{} with $k=150$ (Figure~\ref{fig:tail}a), so a threshold-based estimate would depend heavily on the choice of $k$.
+
+\subsection{Model comparison}
+
+We fitted the SB and LCB distributions, the log-cosh Lomax distribution (the LCB with $\beta=1$), and ten competitors: the Lomax, log-logistic and lognormal distributions; the Burr XII, Dagum, exponentiated Lomax, Marshall--Olkin Lomax, gamma-Lomax and right Pareto lognormal (RPLN) distributions with three parameters; and the four-parameter GB2 distribution \citep{Lomax1954,Burr1942,McDonald1984,MarshallOlkin1997,Gupta1998,Reed2003,KleiberKotz2003,Cordeiro2015}. Table~\ref{tab:models} reports the maximized log-likelihood, AIC, BIC and the Kolmogorov--Smirnov, Cram\'er--von Mises and Anderson--Darling statistics.
+
+\begin{table}[!htbp]
+\centering
+\caption{Fits to the \nRec{} displacement sizes, ordered by AIC. $k$ is the number of parameters; KS, CvM and AD are the Kolmogorov--Smirnov, Cram\'er--von Mises and Anderson--Darling statistics (smaller is better).}
+\label{tab:models}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Model & $k$ & Log-lik. & AIC & BIC & KS & CvM & AD \\
+\midrule
+\tabinput{tab_models.tex}
+\end{tabular}
+\end{table}
+
+The SB distribution has the lowest AIC (\sbAIC{}) and the lowest BIC (\sbBIC{}). The Burr XII distribution is next (AIC \burrAIC{}, larger by \dAICburr{}), followed by the RPLN (\rplnAIC{}). The four-parameter LCB and GB2 distributions attain slightly higher likelihoods but not enough to offset the extra parameter, and the lognormal distribution is far behind (its AIC is larger by \dAICln{}). The differences among the top five models are small, and their goodness-of-fit statistics are almost the same; the SB distribution matches the fit of the four-parameter models with three parameters and has the smallest KS, CvM and AD values among the three-parameter models. Figure~\ref{fig:fit}a shows that the SB and Burr XII densities follow the histogram of $\log_{10}$ sizes closely, while the lognormal density cannot reproduce its sharp peak and long right side.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{fig2_fit.png}
+\caption{(a) Histogram of $\log_{10}$ displacement size with fitted densities. (b) Empirical survival function (circles) and fitted survival functions on log--log axes; the shaded region marks sizes above 10,000.}
+\label{fig:fit}
+\end{figure}
+
+Table~\ref{tab:est} gives the estimates with standard errors. For the SB distribution, $\hat\alpha=\sbAlpha{}$, $\hat\sigma=\sbSigma{}$ and $\hat\beta=\sbBeta{}$, so the estimated tail index is $\hat\alpha\hat\beta=\tailIdx{}$ (standard error \tailSE{}). The 95\% profile-likelihood interval is (\tailLo{}, \tailHi{}) and the parametric bootstrap percentile interval from \Bboot{} resamples is (\tailBootLo{}, \tailBootHi{}). The Burr XII and RPLN fits give almost the same tail index (\burrTail{} and \rplnTail{}). Within the LCB family the restriction $\lambda=1$ that defines the SB distribution is not rejected (likelihood ratio \lrLam{}, $p=\pLam{}$), and the LCB estimate of the tail index is \lcbTail{}. Since $\hat\beta>1/2$, the fitted hazard is of upside-down bathtub type, and since $\hat\alpha\hat\beta<1$ the fitted mean is infinite.
+
+\begin{table}[!htbp]
+\centering
+\caption{Maximum likelihood estimates (standard errors) for the four best-fitting models.}
+\label{tab:est}
+\small
+\begin{tabular}{@{}lp{0.66\textwidth}@{}}
+\toprule
+Model & Estimates \\
+\midrule
+\tabinput{tab_est.tex}
+\end{tabular}
+\end{table}
+
+\subsection{Is the tail a power law?}
+
+The likelihood-ratio test of Theorem~\ref{thm:lr}, comparing the LCB fit with its light-tailed boundary $\delta=0$, gives $\Lambda_n=\lrTail{}$ and $p=\pTail{}$ from the $\tfrac12\chi^2_0+\tfrac12\chi^2_1$ distribution. Within the family, a lognormal-type tail is therefore rejected in favour of a power-law tail at the 0.1\% level. Figure~\ref{fig:fit}b and Table~\ref{tab:exc} show where the power law holds. From about 100 to 5,000 people, the numbers of records above each threshold agree closely with those expected under the SB fit and the other power-law fits. Above 10,000 people they do not: \obsTenThousand{} records exceed 10,000 against \expTenThousand{} expected under the SB fit ($p=\pexcTenThousand{}$ for a count this low under a Poisson approximation), and \obsTwentyThousand{} exceed 20,000 against \expTwentyThousand{} expected. Under the fitted SB model, the probability that the largest of \nRec{} records is no bigger than the observed maximum of \dataMax{} is only \pMaxSB{}. The Burr XII, RPLN and GB2 fits behave in the same way. The lognormal law fits the body poorly and expects about half the observed number of records above 3,000, but because its tail falls away quickly it comes closer to the counts above 10,000.
+
+\begin{table}[!htbp]
+\centering
+\caption{Observed numbers of records above each threshold and numbers expected under the fitted models. The $p$-value is $P(N\le\mathrm{observed})$ for $N$ Poisson with the SB expectation.}
+\label{tab:exc}
+\small
+\begin{tabular}{rrrrrrr}
+\toprule
+Threshold & Observed & SB & $p$ & Burr XII & RPLN & Lognormal \\
+\midrule
+\tabinput{tab_exc.tex}
+\end{tabular}
+\end{table}
+
+The data thus support a power law with tail index near one half over roughly two orders of magnitude, ending in a taper. Part of the taper is built into the way the data are recorded. IDMC splits large incidents into one record per affected location, so a single record rarely covers the whole of a large flood or attack. Statements about sizes far above the largest observation should therefore not rest on extrapolating any of these models.
+
+Within the range of the data, the SB fit gives a median of \qMed{} people (bootstrap 95\% interval \qMedLo{} to \qMedHi{}; empirical value \dataMed{}), a 90th percentile of \qNinety{} (\qNinetyLo{} to \qNinetyHi{}; empirical \qNinetyEmp{}) and a probability of \pThousand{} that a record exceeds 1,000 people (\pThousandLo{} to \pThousandHi{}; empirical \pThousandEmp{}).
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{fig3_tail.png}
+\caption{(a) Hill estimates of the tail index against the number $k$ of upper order statistics; the dashed line and grey band are the SB estimate and its 95\% profile-likelihood interval. (b) Profile log-likelihood of the tail index $\alpha\beta$ under the SB distribution, relative to its maximum; the dotted line marks the 95\% cut-off.}
+\label{fig:tail}
+\end{figure}
+
+\subsection{Sensitivity}
+
+Restricting the data to the \nConf{} conflict records leaves the ranking unchanged: the SB distribution again has the lowest AIC (\confSBAIC{}, against \confBurrAIC{} for the Burr XII and \confRPLNAIC{} for the RPLN), with tail index \confTail{}. Records from one incident share a cause and are reported together, so they need not be independent. Resampling the \nEvents{} incidents with replacement and refitting gave a 95\% bootstrap interval for the tail index of (\clusterLo{}, \clusterHi{}). The central half of these estimates, (\clusterQlo{}, \clusterQhi{}), is close to the record-level interval, but the upper end is much higher, because a resample that omits the incidents behind the largest records has a lighter tail. Because the sizes are counts, many of them tied, we also refitted the SB distribution treating each value $x$ as interval-censored on $(x-0.5,x+0.5]$. The estimates barely changed ($\hat\alpha=\icAlpha{}$, $\hat\sigma=\icSigma{}$, $\hat\beta=\icBeta{}$), and the tail index became \icTail{}. Figure~\ref{fig:tail}a compares the SB interval with the Hill estimates: the model-based interval agrees with the Hill estimates for $k$ above about 120, where the Hill plot levels off, and lies below them for small $k$, which reflects the taper at the top of the sample.

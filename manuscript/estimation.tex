@@ -1,0 +1,50 @@
+\section{Estimation and a test for a power-law tail}\label{sec:estimation}
+
+\subsection{Maximum likelihood}
+
+Let $x_1,\dots,x_n$ be a sample from $\mathrm{SB}(\alpha,\sigma,\beta)$ and write $z_i=(x_i/\sigma)^\beta$ and $w_i=1+z_i$. By Proposition~\ref{prop:sb}(i) the log-likelihood is
+\begin{align*}
+\ell(\alpha,\sigma,\beta)={}&n\log(\alpha\beta)+\alpha\sum_{i=1}^n\log\frac{2w_i}{1+w_i^2}\\
+&+\sum_{i=1}^n\left\{2\log z_i+\log(z_i+2)-\log(1+w_i^2)-\log w_i-\log x_i\right\}.
+\end{align*}
+Since $2w/(1+w^2)<1$ for $w>1$, the score equation for $\alpha$ has the explicit solution
+\[
+\hat\alpha(\sigma,\beta)=-n\Big/\sum_{i=1}^n\log\{2w_i/(1+w_i^2)\},
+\]
+so the likelihood can be profiled over $\alpha$ and maximized numerically over $(\sigma,\beta)$ alone. Let $g(z)=2/z+1/(z+2)-2w/(1+w^2)-1/w+\alpha\{1/w-2w/(1+w^2)\}$ with $w=1+z$. The remaining score equations are
+\[
+\frac{\partial\ell}{\partial\beta}=\frac n\beta+\sum_{i=1}^n g(z_i)\,z_i\log(x_i/\sigma)=0,\qquad
+\frac{\partial\ell}{\partial\sigma}=-\frac\beta\sigma\sum_{i=1}^n g(z_i)\,z_i=0 .
+\]
+The support does not depend on the parameters and the density is smooth in them, so the usual theory applies: the maximum likelihood estimator is consistent and asymptotically normal, with covariance matrix estimated by the inverse of the observed information. We compute the observed information by numerical differentiation. For the tail index $\gamma=\alpha\beta$ we report both a delta-method standard error and a profile-likelihood interval, which need not be symmetric. The LCB family is fitted in the parametrization \eqref{eq:xi}, maximizing over $\xi$ on the whole real line and reporting $|\hat\xi|$, which uses the evenness of the likelihood in $\xi$.
+
+\subsection{Other estimators}
+
+We compare maximum likelihood (MLE) with five other estimators that are often used for new distributions. Let $x_{(1)}<\dots<x_{(n)}$ be the ordered sample and $F_\theta$ the SB distribution function. The maximum product of spacings (MPS) estimator \citep{ChengAmin1983,Ranneby1984} maximizes $\sum_{i=1}^{n+1}\log\{F_\theta(x_{(i)})-F_\theta(x_{(i-1)})\}$ with $F_\theta(x_{(0)})=0$ and $F_\theta(x_{(n+1)})=1$. The ordinary and weighted least-squares estimators (LS, WLS) of \citet{Swain1988} minimize $\sum_i c_i\{F_\theta(x_{(i)})-i/(n+1)\}^2$ with $c_i=1$ and $c_i=(n+1)^2(n+2)/\{i(n-i+1)\}$ respectively. The Cram\'er--von Mises (CvM) estimator minimizes $\sum_i\{F_\theta(x_{(i)})-(2i-1)/(2n)\}^2$, and the Anderson--Darling (AD) estimator minimizes $-n-n^{-1}\sum_i(2i-1)[\log F_\theta(x_{(i)})+\log\{1-F_\theta(x_{(n+1-i)})\}]$ \citep{Stephens1974}. All six are computed by numerical optimization over $(\log\alpha,\log\sigma,\log\beta)$. As a benchmark for the tail index alone we use the Hill estimator $\hat\gamma_H=\{k^{-1}\sum_{j=1}^k\log(x_{(n-j+1)}/x_{(n-k)})\}^{-1}$ with $k=\max(10,\lfloor\sqrt n\rceil)$, where $\lfloor\cdot\rceil$ denotes rounding to the nearest integer \citep{Hill1975}.
+
+\subsection{Testing for a power-law tail}\label{sec:test}
+
+In the parametrization \eqref{eq:xi} with $\delta=\xi^2$, the LCB family has a power-law tail with index $\beta/\xi$ when $\delta>0$ and a lognormal-type tail when $\delta=0$. A power-law tail can therefore be tested through $H_0\colon\delta=0$ against $H_1\colon\delta>0$, using
+\[
+\Lambda_n=2\Big\{\sup_{\delta\ge0,\tau,\sigma,\beta}\ell_n(\delta,\tau,\sigma,\beta)-\sup_{\tau,\sigma,\beta}\ell_n(0,\tau,\sigma,\beta)\Big\}.
+\]
+
+\begin{theorem}\label{thm:lr}
+Suppose $X_1,\dots,X_n$ are independent LCB variables with $\delta=0$ and $(\tau,\sigma,\beta)$ an interior point, and that the Fisher information matrix for $(\delta,\tau,\sigma,\beta)$ at this point is positive definite. Then $\Lambda_n$ converges in distribution to $\tfrac12\chi^2_0+\tfrac12\chi^2_1$, where $\chi^2_0$ denotes a point mass at zero. The test that rejects $H_0$ when $\Lambda_n>\chi^2_{1,1-2a}$ has asymptotic level $a$; for $a=0.05$ the critical value is $2.706$.
+\end{theorem}
+
+\begin{proof}
+Write $u=\log w$ and $t=\xi u/\tau^2$. From \eqref{eq:xi} and Proposition~\ref{prop:general}(i), the log-density is
+\[
+\log f=\log\frac{u}{\tau^2}+\log\frac{\tanh t}{t}-\frac{u^2}{\tau^2}\,\frac{\log\cosh t}{t^2}+\log\frac{\beta z}{xw}.
+\]
+Both $\log(\tanh t/t)$ and $t^{-2}\log\cosh t$ are even analytic functions of $t$, so $\log f$ is an analytic function of $\delta=\xi^2$ near $0$ for each $x$. The series $\log(\tanh t/t)=-t^2/3+O(t^4)$ and $t^{-2}\log\cosh t=1/2-t^2/12+O(t^4)$ give
+\[
+\left.\frac{\partial\log f}{\partial\delta}\right|_{\delta=0}=-\frac{u^2}{3\tau^4}+\frac{u^4}{12\tau^6}.
+\]
+Under $H_0$, $u$ has a Rayleigh distribution with scale $\tau$, so $E(u^2)=2\tau^2$ and $E(u^4)=8\tau^4$. The score therefore has mean zero, and all its moments are finite. The derivatives of $\log f$ up to second order in a neighbourhood of the null point are bounded by polynomials in $u$ and $\log x$, which are integrable under the null. The model is thus regular at $\delta=0$, considered as a point of the extended parameter space $(-\epsilon,\infty)\times(0,\infty)^3$, and the true value lies on the boundary of the restricted space $\delta\ge0$ while the other parameters are interior. The result is Case~5 of \citet{SelfLiang1987}: with one parameter on the boundary and a positive-definite information matrix, the limit is the 50:50 mixture stated.
+\end{proof}
+
+In the parametrization by $\xi$ itself the score for $\xi$ vanishes identically at $\xi=0$, because the likelihood is even in $\xi$, and the information matrix is singular. Working with $\delta=\xi^2$ removes this degeneracy. For the fitted null model in Section~\ref{sec:application} the information matrix is positive definite; its smallest eigenvalue, computed by Monte Carlo, is small but positive. The finite-sample behaviour of the test is examined in Section~\ref{sec:simulation}.
+
+The SB distribution is the LCB member with $\lambda=\xi/\tau^2=1$, an interior restriction, so the hypothesis $\lambda=1$ can be tested by an ordinary likelihood ratio with a $\chi^2_1$ reference distribution. The Burr XII law is reached only as $\tau\to0$, and we compare it with the LCB family through information criteria instead.

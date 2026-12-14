@@ -1,0 +1,347 @@
+id,event_id,displacement_type,type,subtype,qualifier,figure,date,state
+182207,30999,Conflict,Other situations of violence (OSV),Communal violence,total,4914,2025-03-19,Osun
+240140,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,8,2025-10-20,Borno
+240141,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,17,2025-10-20,Borno
+240142,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,16,2025-10-20,Borno
+240145,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,17,2025-10-20,Borno
+240143,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,11,2025-10-21,Borno
+240147,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,26,2025-10-21,Adamawa
+240151,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,78,2025-10-21,Adamawa
+240152,40045,Disaster,Flood,Flood,total,32,2025-10-21,Adamawa
+240144,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,6,2025-10-22,Borno
+240146,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,26,2025-10-22,Adamawa
+240149,40035,Conflict,Other situations of violence (OSV),Crime-related violence,total,18,2025-10-22,Borno
+240148,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,2,2025-10-23,Borno
+240150,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,72,2025-10-23,Adamawa
+240153,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,48,2025-10-23,Adamawa
+240154,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,24,2025-10-24,Adamawa
+240157,40023,Conflict,Other situations of violence (OSV),Communal violence,total,16,2025-10-24,Adamawa
+240155,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,15,2025-10-25,Adamawa
+240163,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,132,2025-10-26,Adamawa
+240158,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,11,2025-10-27,Borno
+240159,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,10,2025-10-27,Borno
+240162,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,84,2025-10-27,Borno
+240169,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,27,2025-10-27,Adamawa
+240170,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,33,2025-10-27,Adamawa
+240160,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,5,2025-10-28,Borno
+240161,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,69,2025-10-28,Adamawa
+240168,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,39,2025-10-28,Borno
+240172,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,41,2025-10-28,Adamawa
+240164,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,108,2025-10-29,Adamawa
+240165,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,6,2025-10-29,Borno
+240166,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,14,2025-10-29,Adamawa
+240167,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,74,2025-10-29,Adamawa
+240171,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,48,2025-10-29,Adamawa
+240175,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,26,2025-10-29,Adamawa
+240173,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,69,2025-10-30,Adamawa
+240174,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,3,2025-10-31,Borno
+240176,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,10,2025-11-01,Borno
+240177,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,14,2025-11-03,Adamawa
+240180,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,27,2025-11-03,Adamawa
+240185,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,8,2025-11-03,Borno
+240178,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,11,2025-11-04,Borno
+240181,40047,Disaster,Flood,Flood,total,17,2025-11-04,Adamawa
+240182,40024,Conflict,Other situations of violence (OSV),Communal violence,total,17,2025-11-04,Adamawa
+240190,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,33,2025-11-04,Adamawa
+240191,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,45,2025-11-04,Adamawa
+240192,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,72,2025-11-04,Adamawa
+238912,40131,Conflict,Other situations of violence (OSV),Crime-related violence,total,3021,2025-11-05,Niger
+240179,40047,Disaster,Flood,Flood,total,79,2025-11-05,Adamawa
+240183,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,5,2025-11-05,Borno
+240184,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,9,2025-11-05,Borno
+240188,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,17,2025-11-05,Adamawa
+240189,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,38,2025-11-05,Adamawa
+239304,40025,Conflict,Other situations of violence (OSV),Communal violence,total,32,2025-11-06,Benue
+240186,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,51,2025-11-06,Borno
+240193,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,15,2025-11-06,Adamawa
+240194,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,13,2025-11-10,Borno
+240195,33607,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,14,2025-11-10,Yobe
+240196,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,25,2025-11-10,Borno
+240197,40047,Disaster,Flood,Flood,total,16,2025-11-10,Adamawa
+240200,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,10,2025-11-10,Borno
+240203,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,132,2025-11-10,Adamawa
+240204,39106,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,17,2025-11-10,Adamawa
+240198,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,7,2025-11-11,Borno
+240199,40036,Conflict,Other situations of violence (OSV),Crime-related violence,total,15,2025-11-11,Borno
+240201,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,9,2025-11-11,Borno
+240207,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,13,2025-11-11,Adamawa
+240202,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,21,2025-11-12,Borno
+240205,40037,Conflict,Other situations of violence (OSV),Crime-related violence,total,5,2025-11-12,Adamawa
+240206,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,27,2025-11-12,Adamawa
+240208,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,36,2025-11-12,Adamawa
+240209,33607,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,66,2025-11-13,Yobe
+238916,40025,Conflict,Other situations of violence (OSV),Communal violence,total,23,2025-11-15,Benue
+240210,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,15,2025-11-15,Borno
+240212,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,11,2025-11-15,Borno
+240211,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,19,2025-11-17,Borno
+240213,40024,Conflict,Other situations of violence (OSV),Communal violence,total,34,2025-11-17,Adamawa
+240215,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,35,2025-11-17,Adamawa
+240225,39106,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,19,2025-11-17,Adamawa
+240214,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,25,2025-11-18,Borno
+240217,33607,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,28,2025-11-18,Yobe
+240219,40024,Conflict,Other situations of violence (OSV),Communal violence,total,25,2025-11-18,Adamawa
+240221,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,32,2025-11-18,Adamawa
+240224,40047,Disaster,Flood,Flood,total,101,2025-11-18,Adamawa
+239453,40116,Conflict,Other situations of violence (OSV),Communal violence,total,240,2025-11-19,Taraba
+240216,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,46,2025-11-19,Borno
+240218,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,15,2025-11-19,Borno
+240220,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,5,2025-11-19,Borno
+240227,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,42,2025-11-19,Adamawa
+239452,40116,Conflict,Other situations of violence (OSV),Communal violence,total,956,2025-11-20,Taraba
+239456,40116,Conflict,Other situations of violence (OSV),Communal violence,total,180,2025-11-20,Taraba
+240222,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,9,2025-11-20,Borno
+240223,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,32,2025-11-20,Adamawa
+218661,37679,Disaster,Flood,Flood,total,4896,2025-11-21,Abia
+218664,36724,Disaster,Flood,Flood,total,51058,2025-11-21,Akwa Ibom
+218666,37682,Disaster,Flood,Flood,total,1050,2025-11-21,Anambra
+218668,37684,Disaster,Flood,Flood,total,268,2025-11-21,Bayelsa
+218671,37687,Disaster,Flood,Flood,total,5518,2025-11-21,Cross River
+218673,36727,Disaster,Flood,Flood,total,9853,2025-11-21,Delta
+218681,37690,Disaster,Flood,Flood,total,7681,2025-11-21,Edo
+218684,36725,Disaster,Flood,Flood,total,17454,2025-11-21,Imo
+218690,37697,Disaster,Flood,Flood,total,5718,2025-11-21,Kebbi
+218692,36722,Disaster,Flood,Flood,total,3680,2025-11-21,Lagos
+218696,37702,Disaster,Flood,Flood,total,363,2025-11-21,Ondo
+218698,36726,Disaster,Flood,Flood,total,10321,2025-11-21,Rivers
+240226,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,12,2025-11-21,Borno
+240228,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,12,2025-11-21,Borno
+240231,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,13,2025-11-21,Borno
+238377,40133,Conflict,Other situations of violence (OSV),Crime-related violence,total,352,2025-11-23,Zamfara
+240233,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,48,2025-11-23,Borno
+240229,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,20,2025-11-24,Borno
+240230,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,9,2025-11-24,Adamawa
+240232,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,29,2025-11-24,Borno
+240234,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,17,2025-11-24,Borno
+240235,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,9,2025-11-24,Borno
+240239,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,47,2025-11-24,Adamawa
+240246,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,6,2025-11-24,Borno
+240236,34795,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,8,2025-11-25,Adamawa
+240237,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,182,2025-11-25,Borno
+240240,40024,Conflict,Other situations of violence (OSV),Communal violence,total,17,2025-11-25,Adamawa
+240241,40047,Disaster,Flood,Flood,total,13,2025-11-25,Nigeria; Yola North
+240247,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,17,2025-11-25,Borno
+240238,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,9,2025-11-26,Borno
+240242,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,10,2025-11-26,Adamawa
+240245,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,48,2025-11-26,Borno
+240248,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,7,2025-11-26,Borno
+238512,40025,Conflict,Other situations of violence (OSV),Communal violence,total,5,2025-11-27,Benue
+240243,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,10,2025-11-27,Borno
+240244,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,54,2025-11-27,Adamawa
+240249,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,11,2025-11-27,Borno
+240250,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,20,2025-11-27,Borno
+237822,40132,Conflict,Other situations of violence (OSV),Crime-related violence,total,1232,2025-11-28,Bauchi
+237823,40132,Conflict,Other situations of violence (OSV),Crime-related violence,total,580,2025-11-28,Bauchi
+237824,40132,Conflict,Other situations of violence (OSV),Crime-related violence,total,377,2025-11-28,Bauchi
+238513,40025,Conflict,Other situations of violence (OSV),Communal violence,total,32,2025-11-28,Benue
+239457,40116,Conflict,Other situations of violence (OSV),Communal violence,total,240,2025-11-28,Taraba
+239459,40116,Conflict,Other situations of violence (OSV),Communal violence,total,180,2025-11-28,Taraba
+240251,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,25,2025-11-28,Borno
+239461,40116,Conflict,Other situations of violence (OSV),Communal violence,total,956,2025-11-29,Taraba
+240257,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,9,2025-11-30,Borno
+240281,40249,Conflict,Other situations of violence (OSV),Crime-related violence,total,15,2025-11-30,Adamawa
+240282,40249,Conflict,Other situations of violence (OSV),Crime-related violence,total,3,2025-11-30,Adamawa
+240285,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,180,2025-11-30,Yobe
+240286,40251,Conflict,Other situations of violence (OSV),Crime-related violence,total,36,2025-11-30,Yobe
+240252,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,22,2025-12-01,Borno
+240253,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,19,2025-12-01,Borno
+240256,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,72,2025-12-01,Adamawa
+240264,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,32,2025-12-01,Adamawa
+240272,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,52,2025-12-01,Borno
+240275,40239,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,21,2025-12-01,Adamawa
+240284,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,6,2025-12-01,Borno
+240287,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,63,2025-12-01,Adamawa
+240254,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,36,2025-12-02,Borno
+240255,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,7,2025-12-02,Adamawa
+240258,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,23,2025-12-02,Adamawa
+240259,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,16,2025-12-02,Adamawa
+240260,33607,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,646,2025-12-02,Yobe
+240261,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,166,2025-12-02,Borno
+240262,33607,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,108,2025-12-02,Yobe
+240265,33607,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,72,2025-12-02,Yobe
+240266,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,96,2025-12-02,Madagali
+240270,40118,Conflict,Other situations of violence (OSV),Communal violence,total,16,2025-12-02,Adamawa
+240271,40118,Conflict,Other situations of violence (OSV),Communal violence,total,21,2025-12-02,Adamawa
+240273,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,62,2025-12-02,Adamawa
+240276,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,12,2025-12-02,Adamawa
+240283,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,9,2025-12-02,Adamawa
+238192,40134,Conflict,Other situations of violence (OSV),Crime-related violence,total,179,2025-12-03,Katsina
+240263,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,17,2025-12-03,Borno
+240268,40232,Conflict,Other situations of violence (OSV),Communal violence,total,72,2025-12-03,Yobe
+240269,33607,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,15,2025-12-03,Yobe
+240280,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,41,2025-12-03,Adamawa
+240267,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,24,2025-12-04,Adamawa
+240274,33607,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,184,2025-12-04,Yobe
+240277,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,35,2025-12-04,Borno
+240278,33607,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,364,2025-12-04,Yobe
+240279,33607,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,312,2025-12-04,Yobe
+240297,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,38,2025-12-04,Borno
+240288,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,5,2025-12-05,Adamawa
+240291,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,7,2025-12-05,Borno
+238859,40117,Conflict,Other situations of violence (OSV),Communal violence,total,116,2025-12-06,Taraba
+238862,40117,Conflict,Other situations of violence (OSV),Communal violence,total,580,2025-12-06,Taraba
+238865,40117,Conflict,Other situations of violence (OSV),Communal violence,total,238,2025-12-06,Taraba
+238864,40117,Conflict,Other situations of violence (OSV),Communal violence,total,250,2025-12-07,Taraba
+240290,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,7,2025-12-07,Borno
+238868,40117,Conflict,Other situations of violence (OSV),Communal violence,total,305,2025-12-08,Taraba
+240289,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,31,2025-12-08,Borno
+240292,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,12,2025-12-08,Borno
+240293,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,48,2025-12-08,Adamawa
+240294,40118,Conflict,Other situations of violence (OSV),Communal violence,total,13,2025-12-08,Adamawa
+240295,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,48,2025-12-08,Adamawa
+240296,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,8,2025-12-08,Borno
+240304,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,108,2025-12-08,Adamawa
+240305,40118,Conflict,Other situations of violence (OSV),Communal violence,total,168,2025-12-08,Adamawa
+240307,40118,Conflict,Other situations of violence (OSV),Communal violence,total,552,2025-12-08,Adamawa
+238496,40119,Conflict,Other situations of violence (OSV),Communal violence,total,2144,2025-12-09,Jigawa
+238736,40119,Conflict,Other situations of violence (OSV),Communal violence,total,763,2025-12-09,Jigawa
+238975,40117,Conflict,Other situations of violence (OSV),Communal violence,total,540,2025-12-09,Taraba
+240300,40118,Conflict,Other situations of violence (OSV),Communal violence,total,54,2025-12-09,Nigeria; Lamurde
+240302,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,58,2025-12-09,Adamawa
+240317,40118,Conflict,Other situations of violence (OSV),Communal violence,total,181,2025-12-09,Adamawa
+240319,40118,Conflict,Other situations of violence (OSV),Communal violence,total,4844,2025-12-09,Adamawa
+240320,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,85,2025-12-09,Adamawa
+240299,40118,Conflict,Other situations of violence (OSV),Communal violence,total,12,2025-12-10,Adamawa
+240301,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,12,2025-12-10,Borno
+240303,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,38,2025-12-10,Adamawa
+240308,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,20,2025-12-10,Borno
+240310,40118,Conflict,Other situations of violence (OSV),Communal violence,total,26,2025-12-10,Adamawa
+240311,33607,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,379,2025-12-10,Yobe
+240314,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,39,2025-12-10,Borno
+240315,33607,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,34,2025-12-10,Yobe
+240312,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,57,2025-12-11,Adamawa
+240313,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,11,2025-12-11,Borno
+240321,33607,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,28,2025-12-11,Yobe
+239064,40118,Conflict,Other situations of violence (OSV),Communal violence,total,34,2025-12-12,Adamawa
+240316,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,27,2025-12-12,Borno
+240318,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,7,2025-12-12,Borno
+240322,33607,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,43,2025-12-12,Yobe
+239465,40135,Conflict,Other situations of violence (OSV),Crime-related violence,total,196,2025-12-13,Zamfara
+240328,40118,Conflict,Other situations of violence (OSV),Communal violence,total,49,2025-12-13,Adamawa
+238193,40134,Conflict,Other situations of violence (OSV),Crime-related violence,total,229,2025-12-15,Katsina
+240323,40118,Conflict,Other situations of violence (OSV),Communal violence,total,9,2025-12-15,Adamawa
+240324,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,26,2025-12-15,Borno
+240325,40253,Conflict,Other situations of violence (OSV),Crime-related violence,total,21,2025-12-15,Borno
+240327,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,19,2025-12-15,Borno
+240330,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,156,2025-12-15,Borno
+240331,40118,Conflict,Other situations of violence (OSV),Communal violence,total,156,2025-12-15,Adamawa
+240332,40118,Conflict,Other situations of violence (OSV),Communal violence,total,120,2025-12-15,Adamawa
+240333,40118,Conflict,Other situations of violence (OSV),Communal violence,total,60,2025-12-15,Adamawa
+240339,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,46,2025-12-15,Adamawa
+240362,40118,Conflict,Other situations of violence (OSV),Communal violence,total,21,2025-12-15,Adamawa
+240329,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,43,2025-12-16,michika
+240338,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,39,2025-12-16,Adamawa
+240349,40118,Conflict,Other situations of violence (OSV),Communal violence,total,17,2025-12-16,Adamawa
+240363,40118,Conflict,Other situations of violence (OSV),Communal violence,total,15,2025-12-16,Adamawa
+239324,40136,Conflict,Other situations of violence (OSV),Crime-related violence,total,109,2025-12-17,Sokoto
+239482,40136,Conflict,Other situations of violence (OSV),Crime-related violence,total,879,2025-12-17,Sokoto
+240334,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,22,2025-12-17,Borno
+240335,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,6,2025-12-17,Borno
+240336,40118,Conflict,Other situations of violence (OSV),Communal violence,total,18,2025-12-17,Adamawa
+240340,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,51,2025-12-17,Adamawa
+240345,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,2,2025-12-17,Borno
+240346,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,29,2025-12-17,Adamawa
+240350,40118,Conflict,Other situations of violence (OSV),Communal violence,total,23,2025-12-17,Adamawa
+240337,40118,Conflict,Other situations of violence (OSV),Communal violence,total,212,2025-12-18,Adamawa
+240341,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,31,2025-12-18,Adamawa
+240342,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,11,2025-12-18,Borno
+240347,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,43,2025-12-18,Adamawa
+240343,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,7,2025-12-19,Borno
+240344,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,33,2025-12-19,Borno
+240348,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,6,2025-12-19,Adamawa
+238194,40134,Conflict,Other situations of violence (OSV),Crime-related violence,total,230,2025-12-24,Katsina
+238885,40135,Conflict,Other situations of violence (OSV),Crime-related violence,total,722,2025-12-27,Zamfara
+240353,39106,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,25,2025-12-27,Benue
+240354,39106,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,65,2025-12-28,Benue
+238354,40120,Conflict,Other situations of violence (OSV),Communal violence,total,25,2025-12-29,Benue
+238355,40120,Conflict,Other situations of violence (OSV),Communal violence,total,65,2025-12-29,Benue
+240351,33604,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,9,2025-12-29,Madagali
+240352,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,13,2025-12-29,Adamawa
+240356,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,5010,2025-12-30,Adamawa
+240357,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,9,2025-12-30,Adamawa
+240361,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,29,2025-12-30,Adamawa
+238886,40135,Conflict,Other situations of violence (OSV),Crime-related violence,total,889,2025-12-31,Zamfara
+240358,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,8,2025-12-31,Adamawa
+240359,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,971,2025-12-31,Adamawa
+240360,33602,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,27,2025-12-31,Adamawa
+242246,40741,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,10000,2026-02-05,Kwara
+245804,41626,Conflict,Other situations of violence (OSV),Crime-related violence,total,359,2026-02-12,Zamfara
+242775,40744,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),approximately,17000,2026-02-14,Niger
+245806,41610,Conflict,Other situations of violence (OSV),Communal violence,total,126,2026-02-15,Benue
+245807,41626,Conflict,Other situations of violence (OSV),Crime-related violence,total,728,2026-02-19,Zamfara
+245808,41626,Conflict,Other situations of violence (OSV),Crime-related violence,total,810,2026-02-22,Zamfara
+245809,41626,Conflict,Other situations of violence (OSV),Crime-related violence,total,97,2026-02-22,Zamfara
+245810,41626,Conflict,Other situations of violence (OSV),Crime-related violence,total,1075,2026-02-22,Zamfara
+245811,41628,Conflict,Other situations of violence (OSV),Crime-related violence,total,158,2026-02-26,Adamawa
+245813,41629,Conflict,Other situations of violence (OSV),Crime-related violence,total,1350,2026-02-27,Bauchi
+245816,41629,Conflict,Other situations of violence (OSV),Crime-related violence,total,600,2026-02-27,Bauchi
+245818,41629,Conflict,Other situations of violence (OSV),Crime-related violence,total,10153,2026-02-28,Gombe
+245820,41629,Conflict,Other situations of violence (OSV),Crime-related violence,total,65,2026-02-28,Bauchi
+245823,41631,Conflict,Other situations of violence (OSV),Crime-related violence,total,1001,2026-03-03,Zamfara
+245822,41630,Conflict,Other situations of violence (OSV),Crime-related violence,total,446,2026-03-05,Bauchi
+245824,41631,Conflict,Other situations of violence (OSV),Crime-related violence,total,2101,2026-03-05,Nigeria; Zurmi
+245826,41620,Conflict,Other situations of violence (OSV),Communal violence,total,509,2026-03-05,Benue
+245828,41620,Conflict,Other situations of violence (OSV),Communal violence,total,89,2026-03-06,Benue
+245830,41620,Conflict,Other situations of violence (OSV),Communal violence,total,19,2026-03-06,Benue
+245833,41620,Conflict,Other situations of violence (OSV),Communal violence,total,41,2026-03-09,Benue
+245835,41614,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,336,2026-03-10,Yobe
+511586,80555,Conflict,Other situations of violence (OSV),Communal violence,total,1918,2026-03-10,Adamawa
+511587,80555,Conflict,Other situations of violence (OSV),Communal violence,total,180,2026-03-10,Taraba
+511589,41611,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,3310,2026-03-10,Adamawa
+511590,41612,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,3667,2026-03-10,Borno
+511591,41614,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),total,721,2026-03-10,Yobe
+511592,80562,Disaster,Mixed disasters,Mixed disasters,total,71,2026-03-10,Adamawa
+245831,41620,Conflict,Other situations of violence (OSV),Communal violence,total,62,2026-03-11,Benue
+245834,41620,Conflict,Other situations of violence (OSV),Communal violence,total,47,2026-03-11,Benue
+245836,41631,Conflict,Other situations of violence (OSV),Crime-related violence,total,270,2026-03-13,Zamfara
+245837,41631,Conflict,Other situations of violence (OSV),Crime-related violence,total,352,2026-03-13,Zamfara
+245838,41633,Disaster,Mixed disasters,Mixed disasters,total,91,2026-03-20,Yobe
+245840,41631,Conflict,Other situations of violence (OSV),Crime-related violence,total,352,2026-03-30,Zamfara
+245464,41602,Conflict,Other situations of violence (OSV),Crime-related violence,total,485,2026-04-06,Katsina
+246237,41792,Conflict,Other situations of violence (OSV),Crime-related violence,total,722,2026-04-15,Zamfara
+246300,41806,Conflict,Other situations of violence (OSV),Crime-related violence,total,378,2026-04-19,Zamfara
+246640,41920,Conflict,Other situations of violence (OSV),Crime-related violence,total,217,2026-04-20,Nigeria; Katsina
+246641,41921,Conflict,Other situations of violence (OSV),Crime-related violence,total,1416,2026-04-20,Zamfara
+246702,41942,Conflict,Other situations of violence (OSV),Crime-related violence,total,1174,2026-04-24,Zamfara
+247874,42397,Disaster,Storm,Storm,total,968,2026-05-15,Zamfara
+250626,42694,Conflict,Other situations of violence (OSV),Crime-related violence,total,2270,2026-05-24,Katsina
+250627,42695,Disaster,Storm,Storm,total,2000,2026-05-31,Plateau
+250825,42759,Conflict,Other situations of violence (OSV),Crime-related violence,total,1560,2026-06-01,Katsina
+251858,42830,Conflict,Other situations of violence (OSV),Crime-related violence,total,484,2026-06-15,Zamfara
+252029,42872,Conflict,Other situations of violence (OSV),Crime-related violence,total,1500,2026-06-18,Zamfara
+252030,42872,Conflict,Other situations of violence (OSV),Crime-related violence,total,1049,2026-06-18,Zamfara
+252031,42872,Conflict,Other situations of violence (OSV),Crime-related violence,total,2502,2026-06-18,Zamfara
+252032,42872,Conflict,Other situations of violence (OSV),Crime-related violence,total,504,2026-06-18,Zamfara
+252033,42872,Conflict,Other situations of violence (OSV),Crime-related violence,total,3001,2026-06-18,Zamfara
+252034,42872,Conflict,Other situations of violence (OSV),Crime-related violence,total,240,2026-06-18,Zamfara
+252512,42972,Disaster,Flood,Flood,more than or equal to,9,2026-06-22,Benue
+252717,42973,Disaster,Flood,Flood,approximately,9,2026-06-30,Lagos
+252719,42996,Conflict,Other situations of violence (OSV),Crime-related violence,more than or equal to,2000,2026-07-12,Nigeria; Plateau
+253229,43071,Disaster,Flood,Flood,more than or equal to,200,2026-07-18,Sokoto
+253882,43214,Conflict,Other situations of violence (OSV),Crime-related violence,total,119,2026-07-28,Katsina
+253883,43214,Conflict,Other situations of violence (OSV),Crime-related violence,total,84,2026-07-28,Katsina
+253884,43214,Conflict,Other situations of violence (OSV),Crime-related violence,total,49,2026-07-28,Katsina
+254000,43223,Conflict,Other situations of violence (OSV),Crime-related violence,total,108,2026-07-28,Zamfara
+254001,43223,Conflict,Other situations of violence (OSV),Crime-related violence,total,132,2026-07-28,Zamfara
+254002,43223,Conflict,Other situations of violence (OSV),Crime-related violence,total,119,2026-07-28,Zamfara
+254535,43330,Conflict,Other situations of violence (OSV),Crime-related violence,total,734,2026-08-08,Katsina
+254536,43330,Conflict,Other situations of violence (OSV),Crime-related violence,total,525,2026-08-08,Katsina
+254537,43330,Conflict,Other situations of violence (OSV),Crime-related violence,total,2250,2026-08-08,Katsina
+254533,43329,Disaster,Flood,Flood,total,307,2026-08-13,Nasarawa
+254427,43309,Disaster,Flood,Flood,total,50,2026-08-14,Cross River
+511810,80624,Conflict,Other situations of violence (OSV),Crime-related violence,total,1260,2026-08-14,Katsina
+511811,80624,Conflict,Other situations of violence (OSV),Crime-related violence,total,91,2026-08-14,Katsina
+511812,80624,Conflict,Other situations of violence (OSV),Crime-related violence,total,56,2026-08-14,Katsina
+511813,80624,Conflict,Other situations of violence (OSV),Crime-related violence,total,49,2026-08-14,Katsina
+511814,80624,Conflict,Other situations of violence (OSV),Crime-related violence,total,54,2026-08-14,Katsina
+511815,80624,Conflict,Other situations of violence (OSV),Crime-related violence,total,25,2026-08-14,Katsina
+511816,80625,Conflict,Other situations of violence (OSV),Crime-related violence,total,3394,2026-08-16,Zamfara
+511817,80625,Conflict,Other situations of violence (OSV),Crime-related violence,total,3559,2026-08-16,Zamfara
+511818,80625,Conflict,Other situations of violence (OSV),Crime-related violence,total,7774,2026-08-16,Zamfara
+512377,80831,Conflict,Other situations of violence (OSV),Crime-related violence,total,3565,2026-08-23,Katsina
+512378,80831,Conflict,Other situations of violence (OSV),Crime-related violence,total,36,2026-08-23,Katsina
+512379,80832,Conflict,Other situations of violence (OSV),Crime-related violence,total,531,2026-08-23,Zamfara
+511628,80568,Conflict,Other situations of violence (OSV),Crime-related violence,total,8031,2026-08-31,Kebbi
+519393,82370,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),more than or equal to,2,2026-09-30,Borno
+519394,82371,Conflict,Non-International armed conflict (NIAC),Non-International armed conflict (NIAC),more than or equal to,1300,2026-09-30,Yobe
+520839,82694,Conflict,Other situations of violence (OSV),Crime-related violence,total,34500,2026-12-06,Plateau
+520840,82694,Conflict,Other situations of violence (OSV),Crime-related violence,total,900,2026-12-06,Plateau

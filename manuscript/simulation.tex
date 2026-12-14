@@ -1,0 +1,63 @@
+\section{Simulation study}\label{sec:simulation}
+
+\subsection{Estimators}
+
+We drew \Rsim{} samples of sizes $n=50$, $100$, $200$ and $500$ from the SB distribution under two settings. Setting~I uses the rounded fit to the application data, \simParOne{}, whose tail index $\alpha\beta=\simTailOne{}$ gives an infinite mean. Setting~II, \simParTwo{}, has tail index \simTailTwo{}, so the mean is finite and the variance infinite. Samples were generated with the quantile function of Proposition~\ref{prop:sb}(ii). For each sample we computed the six estimators of Section~\ref{sec:estimation}, starting the five alternatives at the MLE, and the Hill estimator of $\alpha\beta$ with $k=\max(10,\lfloor\sqrt n\rceil)$.
+
+The tail index is the quantity of most practical interest, and Table~\ref{tab:simA} reports the median error and the median absolute error of each estimator of it. We use medians because at $n=50$ in Setting~II every estimator occasionally returns a tail index more than five times its true value (the MLE in \runTwoFiftyMLE\% of samples, the MPS estimator in \runTwoFiftyMPS\% and the LS estimator in \runTwoFiftyLS\%), and these few samples dominate means and root mean squared errors. Such failures had almost vanished by $n=100$ (\runTwoHundredMLE\% for the MLE) and never occurred in Setting~I.
+
+\begin{table}[!htbp]
+\centering
+\caption{Estimation of the tail index $\alpha\beta$: median error (Med) and median absolute error (MAE) over \Rsim{} samples. The true values are \simTailOne{} in Setting~I and \simTailTwo{} in Setting~II.}
+\label{tab:simA}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l*{4}{rr}}
+\toprule
+ & \multicolumn{2}{c}{$n=50$} & \multicolumn{2}{c}{$n=100$} & \multicolumn{2}{c}{$n=200$} & \multicolumn{2}{c}{$n=500$} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Estimator & Med & MAE & Med & MAE & Med & MAE & Med & MAE \\
+\midrule
+\tabinput{tab_simA.tex}
+\end{tabular}
+\end{table}
+
+All six model-based estimators are close to median-unbiased at every sample size, and their median absolute errors fall roughly in proportion to $n^{-1/2}$. The MLE and the MPS estimator are the most accurate. In Setting~II the MPS estimator has slightly the smaller error at $n=50$ and $n=100$; there the MLE drifts a little upward and the MPS estimator a little downward. From $n=200$ the two are indistinguishable. The weighted least-squares and Anderson--Darling estimators come next, and the unweighted LS and Cram\'er--von Mises estimators, which give little weight to the tails, are the least accurate of the six. The Hill estimator is much less accurate: in Setting~I its median absolute error is 1.7 to 3.4 times that of the MLE, and it is biased in both settings, upward in Setting~I and downward in Setting~II. This is consistent with the second-order term in Proposition~\ref{prop:tail}, which biases threshold-based estimators but not a fit of the whole distribution.
+
+Table~\ref{tab:simP} shows how well the MLE recovers each parameter. The parameter $\alpha$ has the largest relative error in both settings. The tail depends on $\alpha$ and $\beta$ only through their product, and a small sample cannot always separate them: in Setting~I with $n=50$, $\hat\beta$ exceeded 10 in \runawayFifty\% of samples (the true value is 1.56), while the corresponding estimates of $\alpha\beta$ stayed reasonable. All the errors shrink steadily with $n$, and by $n=500$ the median absolute relative errors are between about 5 and 13 per cent.
+
+\begin{table}[!htbp]
+\centering
+\caption{Maximum likelihood estimation of the parameters: median relative error and median absolute relative error, both in per cent, over \Rsim{} samples.}
+\label{tab:simP}
+\small
+\begin{tabular}{cr*{3}{rr}}
+\toprule
+ & & \multicolumn{2}{c}{$\alpha$} & \multicolumn{2}{c}{$\sigma$} & \multicolumn{2}{c}{$\beta$} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Setting & $n$ & Med & MAE & Med & MAE & Med & MAE \\
+\midrule
+\tabinput{tab_simP.tex}
+\end{tabular}
+\end{table}
+
+\subsection{The test for a power-law tail}
+
+To check Theorem~\ref{thm:lr} in finite samples, we generated data from the light-tailed boundary of the LCB family ($\delta=0$) at the parameter values fitted to the application data under $H_0$, and computed $\Lambda_n$ in each sample. For power we generated data from the SB fit of Section~\ref{sec:application}, which has a power-law tail. Table~\ref{tab:simB} gives the results.
+
+\begin{table}[!htbp]
+\centering
+\caption{Size and power of the likelihood-ratio test of $H_0\colon\delta=0$, with critical values from the $\tfrac12\chi^2_0+\tfrac12\chi^2_1$ distribution. $R$ is the number of samples and $P(\Lambda_n=0)$ the proportion in which the fit under $H_1$ stayed on the boundary.}
+\label{tab:simB}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+ & & & & \multicolumn{3}{c}{Rejection rate at level} \\
+\cmidrule(lr){5-7}
+Design & $n$ & $R$ & $P(\Lambda_n=0)$ & 10\% & 5\% & 1\% \\
+\midrule
+\tabinput{tab_simB.tex}
+\end{tabular}
+\end{table}
+
+Under $H_0$ the unrestricted fit stayed on the boundary in \zeroHundred{} of samples with $n=100$ and \zeroThreeHundred{} with $n=300$, close to the probability $1/2$ that the limiting mixture assigns to zero. The rejection rates at the nominal 5\% level were \sizeHundred{} and \sizeThreeHundred{}. At all three levels the test rejected slightly too often at $n=100$ and slightly too rarely at $n=300$, by amounts of the order of the Monte Carlo error. Using the $\chi^2_1$ distribution instead of the mixture would roughly halve these rates and make the test conservative. Against the SB alternative the test rejected at the 5\% level in \powerHundred{} of samples with $n=100$ and in every sample with $n=300$.

@@ -1,0 +1,148 @@
+\section{The log-cosh hazard transformation}\label{sec:transform}
+
+Let $X_0$ be a positive random variable with continuous survival function $S_0(x)=\exp\{-\Lambda_0(x)\}$, where the cumulative hazard $\Lambda_0$ increases from $0$ to $\infty$ and has derivative $r_0$, the baseline hazard.
+
+\begin{definition}\label{def:lc}
+For $\alpha>0$ and $\lambda>0$, the log-cosh transformation of $S_0$ is the distribution with survival function
+\begin{equation}\label{eq:lc}
+S(x)=\{\cosh(\lambda\Lambda_0(x))\}^{-\alpha/\lambda},\qquad x>0,
+\end{equation}
+that is, with cumulative hazard $\Lambda(x)=(\alpha/\lambda)\log\cosh\{\lambda\Lambda_0(x)\}$.
+\end{definition}
+
+\begin{proposition}\label{prop:general}
+Let $X$ have survival function \eqref{eq:lc}.
+\begin{enumerate}
+\item[(i)] $X$ has density $f(x)=\alpha\,r_0(x)\tanh\{\lambda\Lambda_0(x)\}\,S(x)$ and hazard $h(x)=\alpha\,r_0(x)\tanh\{\lambda\Lambda_0(x)\}$. The ratio $h(x)/\{\alpha r_0(x)\}$ increases from $0$ to $1$.
+\item[(ii)] $S(x)=2^{\alpha/\lambda}S_0(x)^{\alpha}\{1+S_0(x)^{2\lambda}\}^{-\alpha/\lambda}$, so $S(x)/S_0(x)^{\alpha}\to 2^{\alpha/\lambda}$ as $x\to\infty$.
+\item[(iii)] As $\lambda\to\infty$, $S(x)\to S_0(x)^{\alpha}$. As $\lambda\to0$ and $\alpha\to\infty$ with $\alpha\lambda=\tau^{-2}$ fixed, $S(x)\to\exp\{-\Lambda_0(x)^2/(2\tau^2)\}$.
+\item[(iv)] For fixed $\alpha$, let $X_\lambda$ denote $X$ with parameter $\lambda$. If $\lambda_1<\lambda_2$ then $X_{\lambda_2}\le_\mathrm{hr}X_{\lambda_1}$, and hence $X_{\lambda_2}\le_\mathrm{st}X_{\lambda_1}$.
+\item[(v)] If $U$ is uniform on $(0,1)$, then $\Lambda_0^{-1}\{\lambda^{-1}\mathrm{arccosh}(U^{-\lambda/\alpha})\}$ has survival function \eqref{eq:lc}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) $\Lambda$ is continuous and increasing with $\Lambda(0)=0$ and $\Lambda(\infty)=\infty$, so \eqref{eq:lc} is a survival function, and differentiating $\Lambda$ gives $h$. The function $\tanh$ increases from $0$ to $1$ on $(0,\infty)$.
+(ii) Write $\cosh(\lambda\Lambda_0)=\{S_0^{-\lambda}+S_0^{\lambda}\}/2=S_0^{-\lambda}(1+S_0^{2\lambda})/2$ and raise it to the power $-\alpha/\lambda$.
+(iii) The first limit follows from (ii). For the second, $\log\cosh t=t^2/2+O(t^4)$ as $t\to0$, so $(\alpha/\lambda)\log\cosh(\lambda\Lambda_0)=\alpha\lambda\Lambda_0^2/2+O(\alpha\lambda^3\Lambda_0^4)\to\Lambda_0^2/(2\tau^2)$.
+(iv) The hazard in (i) increases with $\lambda$ at every $x$, which is the hazard rate order \citep[Section~1.B]{Shaked2007}; the hazard rate order implies the usual stochastic order.
+(v) $P(X>x)=P\{U^{-\lambda/\alpha}>\cosh(\lambda\Lambda_0(x))\}=P\{U<S(x)\}=S(x)$.
+\end{proof}
+
+Part (i) explains the construction. The new hazard is the baseline hazard, scaled by $\alpha$, multiplied by a factor that starts at zero and rises to one. Small values become rarer than under the proportional-hazards model $S_0^\alpha$, and the upper tail is left unchanged up to the constant $2^{\alpha/\lambda}$ in (ii). The parameter $\lambda$ sets how quickly the factor approaches one on the scale of $\Lambda_0$. Part (iii) shows that the family runs from the proportional-hazards model at $\lambda=\infty$ to a light-tailed model in which $\Lambda_0(X)$ has a Rayleigh distribution.
+
+\section{The log-cosh Burr XII family and the sech-Burr distribution}\label{sec:lcb}
+
+\subsection{Definition and special cases}
+
+Take as baseline the log-logistic distribution, whose cumulative hazard is $\Lambda_0(x)=\log w$ with $w=1+(x/\sigma)^{\beta}$, $\sigma>0$, $\beta>0$. Since $\cosh(\lambda\log w)=(w^{\lambda}+w^{-\lambda})/2$, \eqref{eq:lc} becomes
+\begin{equation}\label{eq:lcb}
+S(x)=\left(\frac{2w^{\lambda}}{1+w^{2\lambda}}\right)^{\alpha/\lambda},\qquad w=1+(x/\sigma)^{\beta},\quad x>0,
+\end{equation}
+with density
+\begin{equation}\label{eq:lcbpdf}
+f(x)=\frac{\alpha\beta\,z}{x\,w}\cdot\frac{w^{2\lambda}-1}{w^{2\lambda}+1}\cdot S(x),\qquad z=(x/\sigma)^{\beta}.
+\end{equation}
+We call \eqref{eq:lcb} the log-cosh Burr XII distribution, LCB$(\alpha,\lambda,\sigma,\beta)$. It contains the following cases.
+\begin{itemize}
+\item As $\lambda\to\infty$, the Burr XII distribution $S(x)=\{1+(x/\sigma)^\beta\}^{-\alpha}$ \citep{Burr1942}.
+\item For $\lambda=1$, the sech-Burr distribution $S(x)=\{2w/(1+w^2)\}^{\alpha}=\mathrm{sech}(\log w)^{\alpha}$, studied in Section~\ref{sec:sb}.
+\item For $\beta=1$, a log-cosh Lomax distribution whose baseline is the Lomax law \citep{Lomax1954}.
+\item As $\lambda\to0$ with $\alpha\lambda=\tau^{-2}$, the light-tailed law $S(x)=\exp\{-(\log w)^2/(2\tau^2)\}$, under which $\log w$ is Rayleigh distributed with scale $\tau$.
+\end{itemize}
+
+For inference it is convenient to write $\xi=1/\alpha$ and $\tau^2=1/(\alpha\lambda)$, so that
+\begin{equation}\label{eq:xi}
+S(x)=\{\cosh(\xi\log w/\tau^2)\}^{-\tau^2/\xi^2}.
+\end{equation}
+Because $\log\cosh$ is even, \eqref{eq:xi} depends on $\xi$ only through $\delta=\xi^2$, and it extends continuously to $\delta=0$, where it equals the light-tailed law above. The light-tailed case is therefore an ordinary boundary point $\delta=0$ of the parameter space and not a limit at infinity, and Section~\ref{sec:test} uses this to test for a power-law tail.
+
+\begin{remark}\label{rem:three}
+Formula \eqref{eq:xi} also makes sense for $\delta<0$. Writing $\delta=-\kappa^2$ and using $\cosh(i t)=\cos t$ gives $S(x)=\{\cos(\kappa\log w/\tau^2)\}^{\tau^2/\kappa^2}$ for $\log w<\pi\tau^2/(2\kappa)$ and $S(x)=0$ beyond, a distribution with a finite upper endpoint. As with the generalized Pareto distribution, the sign of one parameter then decides whether the tail is of power type, lognormal type or bounded. We do not pursue the case $\delta<0$ here.
+\end{remark}
+
+\subsection{Tail behaviour}
+
+\begin{proposition}\label{prop:tail}
+Let $X\sim\mathrm{LCB}(\alpha,\lambda,\sigma,\beta)$. As $x\to\infty$,
+\begin{equation}\label{eq:tail}
+S(x)=2^{\alpha/\lambda}(x/\sigma)^{-\alpha\beta}\left\{1+O\!\left(x^{-\beta\min(1,2\lambda)}\right)\right\}.
+\end{equation}
+Hence $S$ is regularly varying with index $-\alpha\beta$, $E(X^r)<\infty$ if and only if $r<\alpha\beta$, and $X$ is in the max-domain of attraction of the Fr\'echet law with index $\alpha\beta$. If $X_{n:n}$ is the largest of $n$ independent copies of $X$ and $a_n=\sigma(2^{\alpha/\lambda}n)^{1/(\alpha\beta)}$, then $P(X_{n:n}\le a_ny)\to\exp(-y^{-\alpha\beta})$ for $y>0$.
+\end{proposition}
+
+\begin{proof}
+By Proposition~\ref{prop:general}(ii), $S(x)=2^{\alpha/\lambda}w^{-\alpha}(1+w^{-2\lambda})^{-\alpha/\lambda}$. Now $w^{-\alpha}=(x/\sigma)^{-\alpha\beta}\{1+(\sigma/x)^{\beta}\}^{-\alpha}=(x/\sigma)^{-\alpha\beta}\{1+O(x^{-\beta})\}$ and $(1+w^{-2\lambda})^{-\alpha/\lambda}=1+O(x^{-2\lambda\beta})$, which gives \eqref{eq:tail}. A function of the form $Cx^{-\alpha\beta}\{1+o(1)\}$ is regularly varying with index $-\alpha\beta$, and $E(X^r)=r\int_0^\infty x^{r-1}S(x)\,dx$ is finite exactly when $r<\alpha\beta$. Regular variation of $S$ is necessary and sufficient for the Fr\'echet domain of attraction, and $nS(a_ny)\to y^{-\alpha\beta}$ gives the limit of the maximum \citep[Theorem~1.2.1]{deHaan2006}.
+\end{proof}
+
+The tail index $\alpha\beta$ is thus the product of the Burr XII parameters, as for the Burr XII law itself, while $\lambda$ changes only the constant and the second-order term. The order of the correction, $x^{-\beta\min(1,2\lambda)}$, controls the bias of tail estimators such as that of \citet{Hill1975} \citep[Chapter~3]{deHaan2006}. At the light-tailed boundary, $\log S(x)=-(\log w)^2/(2\tau^2)\sim-\beta^2(\log x)^2/(2\tau^2)$, a lognormal-type tail with all moments finite.
+
+\subsection{The sech-Burr distribution}\label{sec:sb}
+
+Setting $\lambda=1$ gives a three-parameter distribution with algebraic distribution function,
+\begin{equation}\label{eq:sb}
+F(x)=1-\left(\frac{2w}{1+w^2}\right)^{\alpha},\qquad w=1+(x/\sigma)^{\beta},\quad x>0,
+\end{equation}
+with $\alpha,\sigma,\beta>0$. We write $X\sim\mathrm{SB}(\alpha,\sigma,\beta)$. Its tail index is $\alpha\beta$ and, by Proposition~\ref{prop:tail}, $S(x)=2^{\alpha}(x/\sigma)^{-\alpha\beta}\{1+O(x^{-\beta})\}$.
+
+\begin{proposition}\label{prop:sb}
+Let $X\sim\mathrm{SB}(\alpha,\sigma,\beta)$, $z=(x/\sigma)^\beta$ and $w=1+z$.
+\begin{enumerate}
+\item[(i)] The density and hazard are
+\[
+f(x)=\frac{\alpha\beta\,z^2(z+2)}{x\,w\,(1+w^2)}\left(\frac{2w}{1+w^2}\right)^{\alpha},\qquad
+h(x)=\frac{\alpha\beta\,z^2(z+2)}{x\,w\,(1+w^2)}.
+\]
+\item[(ii)] For $0<p<1$, with $q=(1-p)^{1/\alpha}$, the quantile function is
+\[
+Q(p)=\sigma\left\{\frac{1-q+\sqrt{1-q^{2}}}{q}\right\}^{1/\beta}.
+\]
+In particular the median is $Q(1/2)$ with $q=2^{-1/\alpha}$, and $Q(U)$ with $U$ uniform on $(0,1)$ generates SB variates.
+\item[(iii)] If $\beta\le1/2$ the hazard is decreasing. If $\beta>1/2$ it increases from $h(0+)=0$ to a single maximum and then decreases. In both cases $h(x)\sim\alpha\beta/x$ as $x\to\infty$. The density has $f(0+)=\infty$, $\alpha/(2\sigma)$ or $0$ according as $\beta<1/2$, $\beta=1/2$ or $\beta>1/2$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) follows from Proposition~\ref{prop:general}(i) with $r_0(x)=\beta z/(xw)$ and $\tanh(\log w)=(w^2-1)/(w^2+1)=z(z+2)/(1+w^2)$.
+(ii) $S(x)=1-p$ is equivalent to $qw^2-2w+q=0$, whose root with $w\ge1$ is $w=\{1+(1-q^2)^{1/2}\}/q$.
+(iii) Substituting $x=\sigma z^{1/\beta}$,
+\[
+h=\frac{\alpha\beta}{\sigma}\,\frac{z^{2-1/\beta}(z+2)}{(1+z)\{1+(1+z)^2\}},\qquad
+z\frac{d\log h}{dz}=2-\frac1\beta-\varphi(z),
+\]
+with $\varphi(z)=z/\{(z+1)(z+2)\}+2z(z+1)/\{1+(1+z)^2\}$. Here $\varphi(0)=0$ and $\varphi(z)\to2$ as $z\to\infty$. Moreover
+\[
+\varphi'(z)=\frac{2-z^2}{(z+1)^2(z+2)^2}+\frac{2(z^2+4z+2)}{\{1+(1+z)^2\}^2}>0 .
+\]
+This is clear for $z\le\sqrt2$. For $z>\sqrt2$ it follows from $1+(1+z)^2<(z+1)(z+2)$ and $2(z^2+4z+2)>z^2-2$. So $\varphi$ increases from $0$ to $2$, and $z\,d\log h/dz$ decreases from $2-1/\beta$ to $-1/\beta$. If $\beta\le1/2$ it is negative throughout and $h$ decreases. If $\beta>1/2$ it changes sign exactly once, from positive to negative. The limits follow from the displayed form of $h$ and from $f=hS$ with $S(0)=1$.
+\end{proof}
+
+Figure~\ref{fig:shapes} shows densities and hazards for several parameter values. The density was unimodal at every point of a grid of parameter values that we checked numerically, although we have no general proof. The parameter $\beta$ governs the behaviour near the origin, where $F(x)\sim\alpha(x/\sigma)^{2\beta}/2$, and together with $\alpha$ it sets the tail index. The scale $\sigma$ locates the body.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{fig1_shapes.png}
+\caption{Density (a) and hazard (b) of the sech-Burr distribution with $\sigma=1$ and the values of $\alpha$ and $\beta$ shown.}
+\label{fig:shapes}
+\end{figure}
+
+\begin{proposition}\label{prop:moments}
+Let $X\sim\mathrm{SB}(\alpha,\sigma,\beta)$ and $W=1+(X/\sigma)^{\beta}$. For $t<\alpha$,
+\begin{equation}\label{eq:mgf}
+E(W^{t})=1+t\,2^{\alpha-1}B_{1/2}\!\left(\frac{\alpha-t}{2},\frac{\alpha+t}{2}\right),
+\end{equation}
+where $B_y(a,b)=\int_0^y s^{a-1}(1-s)^{b-1}\,ds$ is the incomplete beta function, and $E(W^t)=\infty$ for $t\ge\alpha$. In particular $E(\log W)=2^{\alpha-2}B(\alpha/2,\alpha/2)$. For $0<r<\alpha\beta$,
+\[
+E(X^{r})=\frac{r\sigma^{r}}{\beta}\int_0^\infty z^{r/\beta-1}\left\{\frac{2(1+z)}{1+(1+z)^2}\right\}^{\alpha}dz .
+\]
+\end{proposition}
+
+\begin{proof}
+$V=\log W$ has survival function $P(V>v)=\mathrm{sech}(v)^\alpha$ for $v>0$. Integration by parts gives $E(e^{tV})=1+t\int_0^\infty e^{tv}\mathrm{sech}(v)^\alpha\,dv$ when the integral is finite, that is, when $t<\alpha$. Writing $\mathrm{sech}(v)^\alpha=2^\alpha e^{-\alpha v}(1+e^{-2v})^{-\alpha}$ and substituting $s=e^{-2v}$ and then $y=s/(1+s)$ gives
+\[
+\int_0^\infty e^{tv}\mathrm{sech}(v)^\alpha\,dv=2^{\alpha-1}\int_0^{1}s^{(\alpha-t)/2-1}(1+s)^{-\alpha}ds=2^{\alpha-1}B_{1/2}\!\left(\frac{\alpha-t}{2},\frac{\alpha+t}{2}\right).
+\]
+Differentiating \eqref{eq:mgf} at $t=0$ gives $E(V)=2^{\alpha-1}B_{1/2}(\alpha/2,\alpha/2)$, and $B_{1/2}(a,a)=B(a,a)/2$ by symmetry. The last formula is $E(X^r)=r\int_0^\infty x^{r-1}S(x)\,dx$ after the substitution $z=(x/\sigma)^\beta$.
+\end{proof}
+
+When $\alpha\beta\le1$ the mean of $X$ is infinite, but the logarithmic moments in Proposition~\ref{prop:moments} always exist and give location and spread on the scale on which such data are usually viewed. The distribution of the $i$th order statistic of a sample of size $n$ follows from \eqref{eq:sb} in the usual way, $f_{i:n}(x)=\{n!/((i-1)!(n-i)!)\}f(x)F(x)^{i-1}S(x)^{n-i}$, and the limit law of the maximum is given in Proposition~\ref{prop:tail} with $a_n=\sigma(2^\alpha n)^{1/(\alpha\beta)}$.

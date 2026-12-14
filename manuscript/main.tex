@@ -1,0 +1,124 @@
+\documentclass[11pt, twoside]{article}
+\usepackage[dvips]{graphics}
+\usepackage{pgfplots}
+\usepackage{diagbox}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage[centertags]{amsmath}
+\usepackage[section]{placeins}
+\usepackage{amsfonts}
+\usepackage{amsmath, amssymb, amsthm, fancybox, array, natbib, mathrsfs, hyperref}
+\usepackage{graphicx}
+\usepackage[misc]{ifsym}
+\pagestyle{myheadings}
+\usepackage{subfigure}
+\usepackage{amscd}
+\usepackage{amsthm}
+\usepackage{psfrag}
+\usepackage{enumerate}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{pxfonts}
+\usepackage{dsfont}
+\usepackage{float}
+\usepackage{newlfont}
+\usepackage{multirow}
+\usepackage[top=50mm,  bottom=20mm,  left=30mm,  right=40mm]{geometry}
+\usepackage{hyperref}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=red,
+  citecolor=blue,
+  urlcolor=blue
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{xca}[theorem]{Exercise}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\def\pn{\par\noindent}
+\def\cen{\centerline}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% additions for this manuscript
+\usepackage{booktabs}
+\makeatletter\newcommand{\tabinput}[1]{\@@input #1 }\makeatother
+\providecommand{\doi}[1]{\href{https://doi.org/#1}{https://doi.org/#1}}
+\graphicspath{{../figures/}}
+\emergencystretch=1.5em
+\input{numbers.tex}
+\newif\ifblind
+\input{blind.tex}
+
+\begin{document}
+
+\setcounter{page}{1}
+\thispagestyle{empty}
+\vskip-0.5cm
+%\noindent{\scriptsize\textbf{JIRSS (Year)}} \\
+%\noindent{\scriptsize\textbf{Vol. 00,  No. 00,  pp 00-00}}\\
+%\noindent{\scriptsize\textbf{DOI: By Editor}}
+\ifblind
+\markboth{~~\hrulefill~~ \small Anonymous}
+{\small Sech-Burr Distribution and Power-Law Tails ~~\hrulefill~~ }
+\else
+\markboth{~~\hrulefill~~ \small Dongnaan et al.}
+{\small Sech-Burr Distribution and Power-Law Tails ~~\hrulefill~~ }
+\fi
+
+\topmargin=0mm
+\vspace{2cm}
+
+\noindent{\Large\textbf{The Sech-Burr Distribution and a Likelihood Ratio Test for Power-Law Tails, with Application to Displacement Event Sizes in Nigeria}}\\[0.7cm]
+\ifblind
+\noindent\textbf{Authors' names and affiliations removed for review}\\\\
+\else
+\noindent\textbf{
+Godswill Apameh Dongnaan$^{1}$,
+Kingsley Chinedu Nwankwo$^{1}$,
+Rauf Ibrahim$^{1}$}\\\\
+{\small
+$^{1}$Department of Statistics, Faculty of Physical Sciences, University of Abuja, Abuja-FCT, Nigeria.}\\\\
+%Received: , Accepted: , Published online:
+\renewcommand{\thefootnote}{}
+\footnotetext{\hskip-0.6cm
+Godswill Apameh Dongnaan (apameh.dongnaan@uniabuja.edu.ng) \textsc{\textbf{Corresponding Author}}.\\
+Kingsley Chinedu Nwankwo (chinedu.nwankwo@uniabuja.edu.ng).\\
+Rauf Ibrahim (rauf.ibrahim@uniabuja.edu.ng).}
+\fi
+\vspace{0.7cm}
+
+{\noindent\textbf{Abstract.}}
+\input{abstract.tex}\\[2mm]
+{\noindent\textbf{Keywords.}}
+Boundary likelihood ratio test, Burr XII distribution, Heavy-tailed distribution, Internal displacement, Power-law tail.\\[2mm]
+
+\noindent\textbf{MSC:} Primary 62E15; Secondary 60E05, 62F03, 62G32.
+\renewcommand{\thefootnote}{\arabic{footnote}}
+\setcounter{footnote}{0}
+
+\vspace*{0.3cm}
+
+\input{intro.tex}
+\input{model.tex}
+\input{estimation.tex}
+\input{simulation.tex}
+\input{app_section.tex}
+\input{conclusion.tex}
+
+\input{backmatter.tex}
+
+\bibliographystyle{sn-vancouver-ay}
+\bibliography{references}
+
+\end{document}
